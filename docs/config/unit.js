@@ -17,11 +17,9 @@ const rows = [
   ['12', '700648', 'Building B', 'First', 'Loop area between buildings', 'Loop'],
   ['13', '700654', 'Building B', 'First', 'Rotary 1', 'Rotary printing'],
   ['14', '700634', 'Building B', 'First', 'Rotary 2', 'Rotary printing'],
-  ['14a', null, 'Building A', 'Second', 'Sample table, printing', 'Printing', { note: 'WiFi point. No device ID in the sensor list' }],
   ['15', '57549C', 'Building A', 'Second', 'Charkha', 'Charkha'],
   ['16', '5761A0', 'Building A', 'Second', 'Outside digital printing, combination printing', 'Printing'],
   ['17', '576174', 'Building A', 'Second', 'Greige area near compressor', 'Greige'],
-  ['20', null, 'Building A', 'First', 'Printing area, finishing', 'Printing', { note: 'AQI device. No device ID in the sensor list' }],
 ];
 
 export default {
