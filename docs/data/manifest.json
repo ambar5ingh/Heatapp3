@@ -1,1 +1,22 @@
-{ "mode": "demo" }
+{
+  "mode": "live",
+  "source": "Airowl sensors, Oizom viewer. 10-minute averages of raw readings",
+  "refreshed": "2026-12-29 13:19",
+  "averagedMinutes": 10,
+  "readings": [
+    "readings.csv"
+  ],
+  "quality": {
+    "received": 322566,
+    "valid": 322566,
+    "missing": 0,
+    "rhRange": 0,
+    "tempRange": 0,
+    "duplicate": 0,
+    "badTime": 0
+  },
+  "surat": {
+    "file": "surat.csv",
+    "station": "Surat Airport (VASU) METAR, via Iowa Environmental Mesonet"
+  }
+}
